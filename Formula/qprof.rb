@@ -1,18 +1,18 @@
 class Qprof < Formula
   desc "TUI query-performance profiler and explorer for MySQL and PostgreSQL"
   homepage "https://qprof.dev"
-  version "0.1.0"
+  version "0.1.1"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/jbmittet/qprof/releases/download/v0.1.0/qprof-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "523b74b3be092fc98e98a4e5ea3a1c7a5606dcdee4d54adc23499718abb17ced"
+      url "https://github.com/jbmittet/qprof/releases/download/v0.1.1/qprof-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "ab3436daddbda4d5fc76eb10ccd1c4e7c7c9dce00360819ef27b916c0667ce0c"
     end
 
     on_intel do
-      url "https://github.com/jbmittet/qprof/releases/download/v0.1.0/qprof-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "30ae814c37c3986535e522345dc61d25703e0aec7e9580e1e51bbd18d66cb219"
+      url "https://github.com/jbmittet/qprof/releases/download/v0.1.1/qprof-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "87e392f9f5e532e490994843e77963b8e2bb072f5d8e3da750cbd18ce82f11c4"
     end
   end
 
@@ -20,13 +20,13 @@ class Qprof < Formula
     depends_on "openssl@3"
 
     on_arm do
-      url "https://github.com/jbmittet/qprof/releases/download/v0.1.0/qprof-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5ac17ee3bad7520c2534378a01627550790e420af8e74239bd53a1ebd36677fc"
+      url "https://github.com/jbmittet/qprof/releases/download/v0.1.1/qprof-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "19bf05a389b9f0338fe0f53167dad285e8cc754798b409cd9c4d702b05e0754f"
     end
 
     on_intel do
-      url "https://github.com/jbmittet/qprof/releases/download/v0.1.0/qprof-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0330c98d83a7f79c24cf2f7c204f9c716e485a9f3d243feba358e509ae9234bb"
+      url "https://github.com/jbmittet/qprof/releases/download/v0.1.1/qprof-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "178909e68bd1f3e9d9fad234f8e7ef0b86a3daebf94b959aefb50a984688941a"
     end
   end
 
